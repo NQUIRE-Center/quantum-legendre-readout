@@ -1,0 +1,6 @@
+# downloaded DNS statistics (fetched by data/download_data.sh, not redistributed)
+data/dns/
+data/duct/
+# Python caches
+__pycache__/
+*.pyc
